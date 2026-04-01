@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npm create:*)",
+      "Bash(npm config:*)",
+      "Bash(rm -rf \"F:/AIcoding/gift-book-ops/backend/F\")",
+      "Bash(rm -rf \"F:/AIcoding/gift-book-ops/frontend\")",
+      "Bash(npx create-vite:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
